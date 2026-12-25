@@ -8,9 +8,9 @@
 
 Стабильный опубликованный выпуск • Windows 10/11 • [Что нового и исходники](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/tag/v1.14.17)
 
-### 📱 [СКАЧАТЬ ДЛЯ ANDROID — 0.4.18 (.APK)](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/download/android-v0.4.18/RDDG-Connect-Android-0.4.18-test.apk)
+### 📱 [СКАЧАТЬ ДЛЯ ANDROID — 0.4.19 (.APK)](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/download/android-v0.4.19/RDDG-Connect-Android-0.4.19-test.apk)
 
-Последний опубликованный тестовый выпуск • [Что нового](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/tag/android-v0.4.18)
+Последний опубликованный тестовый выпуск • [Что нового и исходники](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/tag/android-v0.4.19)
 
 [Все опубликованные выпуски](https://github.com/Cr4zy-F0x/RDDG-Connect/releases)
 
