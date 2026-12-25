@@ -4,9 +4,9 @@
 
 ## Скачать RDDG Connect
 
-### 💻 [СКАЧАТЬ ДЛЯ WINDOWS — 1.14.17 (.EXE)](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/download/v1.14.17/RDDG-Connect-1.14.17-Public-Setup.exe)
+### 💻 [СКАЧАТЬ ДЛЯ WINDOWS — 1.14.19 (.EXE)](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/download/v1.14.19/RDDG-Connect-1.14.19-Public-Setup.exe)
 
-Стабильный опубликованный выпуск • Windows 10/11 • [Что нового и исходники](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/tag/v1.14.17)
+Стабильный опубликованный выпуск • Windows 10/11 • [Что нового](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/tag/v1.14.19)
 
 ### 📱 [СКАЧАТЬ ДЛЯ ANDROID — 0.4.19 (.APK)](https://github.com/Cr4zy-F0x/RDDG-Connect/releases/download/android-v0.4.19/RDDG-Connect-Android-0.4.19-test.apk)
 
